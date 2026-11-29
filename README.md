@@ -1,4 +1,4 @@
-# CV Match AI
+ # CV Match AI
 
 API que compara um currículo com uma vaga, dá uma nota de compatibilidade de 0 a 100, mostra quais competências da vaga estão faltando e sugere melhorias usando IA.
 
